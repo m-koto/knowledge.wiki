@@ -4,7 +4,7 @@
 
 ## 初期設定
 デフォルトのワーキングディレクトリの変更
-RStudio > preferences > General > Default working directory
+`RStudio > preferences > General > Default working directory`
 
 再起動することで反映される
 
