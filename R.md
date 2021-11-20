@@ -9,5 +9,8 @@ RStudio > preferences > General > Default working directory
 再起動することで反映される
 
 ## メモ
-* 余りの演算子は %%
-* べき乗の演算子は ^
+### 演算子
+* 余り
+`a%%b` a を b で割ったときの余り
+* べき乗
+`a^b` aのb乗
