@@ -3,7 +3,7 @@
 * [R](https://www.r-project.org/about.html) 
 * [RStudio](https://www.rstudio.com/products/rstudio/)
 
-### 初期設定
+### RStudio の初期設定
 デフォルトのワーキングディレクトリの変更
 
 `RStudio > preferences > General > Default working directory`
