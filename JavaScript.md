@@ -45,3 +45,22 @@ reader.on('close', () => {
 
 let array = lines[0].split(" ").map(Number);
 
+# ソート
+JavaScriptのソートは破壊的
+同じ序列を持つ値の順番が保証されない(return 0する)
+逆順にするときは .reverse() する
+## ２次元配列を複数条件でソート(数値の降順)
+```
+array = [[50, 30],[35, 40],[35, 50]];
+```
+```
+array.sort((x, y) => {
+  //配列[0]でソート
+  if ( x[0] > y[0] ) return 1;
+  if ( x[0] < y[0] ) return -1;
+  //配列[1]でソート
+  if ( x[1] > y[1] ) return 1;
+  if ( x[1] < y[1] ) return -1;
+  return 0;
+});
+```
