@@ -47,8 +47,8 @@ let array = lines[0].split(" ").map(Number);
 
 # ソート
 JavaScriptのソートは破壊的
-同じ序列を持つ値の順番が保証されない(return 0する)
-逆順にするときは .reverse() する
+同じ序列を持つ値の順番が保証されない(return 0する)  
+逆順にするときは .reverse() する  
 ## 連想配列のソート
 ```
 [{score:55},{score:33},{score:44}].sort((x , y) => (x.score - y.score));
