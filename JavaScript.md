@@ -64,14 +64,14 @@ array[0]
 array[array.length - 1]
 array.slice(-1)[0] //sliceは配列で返されるため、[0]でスカラー値に変換する、ただし配列が空の場合undefined
 ```
-## 検索
-### 一致する最初の要素を取り出す
+## 検索・フィルター
+### 一致する最初の要素を返す
 ```
 array.findIndex(x => x === k ); //kに一致する要素の添字を返す
 ```
-### 一致する要素の添字をすべて取り出す
+### 一致する要素の添字をすべて配列で返す
 ```
-array.reduce((arr, value, i) => (value === k && arr.push(i), arr), []); //kに一致する要素の添字を返す
+array.reduce((arr, value, i) => (value === k && arr.push(i), arr), []); //kに一致する要素の添字を配列で返す
 ```
 
 ## ソート
