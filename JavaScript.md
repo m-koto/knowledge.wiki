@@ -49,7 +49,8 @@ let array = lines[0].split(" ").map(Number);
 ## 先頭・末尾を取得する
 先頭 array[0]  
 末尾 array[array.length - 1]
-末尾 array.slice(-1)[0]  //sliceは配列で返されるため、[0]でスカラー値に変換する
+末尾 array.slice(-1)[0]  
+//sliceは配列で返されるため、[0]でスカラー値に変換する、ただし配列が空の場合undefined
 
 ## ソート
 JavaScriptのソートは破壊的
