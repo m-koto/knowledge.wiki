@@ -46,13 +46,29 @@ reader.on('close', () => {
 let array = lines[0].split(" ").map(Number);
 
 # 配列
+## 配列の結合
+```
+let a = [1,2,3]
+let b = [4,5,6]
+
+let c = [...a,...b]
+```
+
 ## 先頭・末尾を取得する
 ```
 先頭 array[0]
 末尾 array[array.length - 1]
-末尾 array.slice(-1)[0]  //sliceは配列で返されるため、[0]でスカラー値に変換する、ただし配列が空の場合undefined
+末尾 array.slice(-1)[0] //sliceは配列で返されるため、[0]でスカラー値に変換する、ただし配列が空の場合undefined
 ```
-
+## 検索
+### 一致する最初の要素を取り出す
+```
+array.findIndex(x => x === k ); //kに一致する要素の添字を返す
+```
+### 一致する要素の添字をすべて取り出す
+```
+array.reduce((arr, value, i) => (value === k && arr.push(i), arr), []); //kに一致する要素の添字を返す
+```
 
 ## ソート
 JavaScriptのソートは破壊的
