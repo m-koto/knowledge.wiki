@@ -45,6 +45,22 @@ reader.on('close', () => {
 
 let array = lines[0].split(" ").map(Number);
 
+## 入力がn行に複数を２次元配列で格納
+```
+4
+1 ２
+3 4
+5 6
+7 8
+```
+```
+const [n]= parseInt(lines[0]);
+let array = []
+for (let i = 1; i <= n; i++) {
+  array.push(lines[i].split(' ').map(Number));
+}
+```
+
 # 配列
 ## 配列の結合
 ```
