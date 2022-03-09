@@ -42,8 +42,9 @@ reader.on('close', () => {
 });
 ```
 ## 入力が1行に複数(数値で格納)
-
+```
 let array = lines[0].split(" ").map(Number);
+```
 
 ## 入力がn行に複数を２次元配列で格納
 ```
