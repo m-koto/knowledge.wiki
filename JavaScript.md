@@ -112,7 +112,8 @@ JavaScriptのソートは破壊的
 });
 ```
 
-## 特筆すべき言語仕様
+## メモ
+### NaN === NaN
 ```
 if(paserInt(num) === NaN) {}
 
@@ -120,3 +121,15 @@ if(isNaN(num)) {}
 ```
 前者の条件式は、 NaN === NaN が false になるため必ず false になる
 NaN の判定には後者の isNaN を利用する
+
+### 代入
+```
+let [d,f] = b.filter(x => x %2 ===0)
+```
+↑はいいけど  
+↓はだめ
+```
+let {A, B} = b.filter(x => x %2 ===0)
+```
+
+
