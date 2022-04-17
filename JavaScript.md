@@ -111,3 +111,12 @@ JavaScriptのソートは破壊的
   return 0;
 });
 ```
+
+## 特筆すべき言語仕様
+```
+if(paserInt(num) === NaN) {}
+
+if(isNaN(num)) {}
+```
+前者の条件式は、 NaN === NaN が false になるため必ず false になる
+NaN の判定には後者の isNaN を利用する
