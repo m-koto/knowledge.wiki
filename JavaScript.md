@@ -112,6 +112,16 @@ JavaScriptのソートは破壊的
 });
 ```
 
+## 配列の出力
+### for … of による indexつきの出力
+```
+for (const [index, value] of ['a', 'b'].entries()) {
+  console.log(`${index}番目は${value}`);
+}  
+//0番目はa
+//1番目はb
+```
+
 ## メモ
 ### NaN === NaN
 ```
