@@ -68,6 +68,8 @@ for (let i = 1; i <= n; i++) {
 let array = [[...Array(N)].map(x => x = 0)]; //要素Nの配列で値0埋め
 let array = [...Array(N)].map((_, i) => i + 1); //要素Nの配列で値を1から連番
 let arrayReverse = [...Array(N)].map((_, i) => i + 1).reverse(); //要素Nの配列で値をNから1まで連番
+
+let array2d = [...Array(N)].map(x => x = [...Array(N)].map(x => x = 0)); //要素Nの2次元配列で値0埋め
 ```
 
 ## 配列の結合
