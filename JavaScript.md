@@ -65,7 +65,7 @@ for (let i = 1; i <= n; i++) {
 # 配列
 ## 配列の作成
 ```
-let array = [[...Array(N)].map(x => x = 0)]; //要素Nの配列で値0埋め
+let array = [...Array(N)].map(x => x = 0); //要素Nの配列で値0埋め
 let array = [...Array(N)].map((_, i) => i + 1); //要素Nの配列で値を1から連番
 let arrayReverse = [...Array(N)].map((_, i) => i + 1).reverse(); //要素Nの配列で値をNから1まで連番
 
