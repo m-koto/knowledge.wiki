@@ -62,6 +62,25 @@ for (let i = 1; i <= n; i++) {
 }
 ```
 
+## 文字列
+### 文字列の逆順(反転)
+JavaScriptには文字列に対する組み込みのreverse関数は存在しないため、下記のいずれかの方法を取る
+#### メソッドチェーンを用いる方法
+```
+str.split("").reverse().join("");
+```
+#### forループを用いる方法
+```
+let reverseString = "";
+for (let i = str.length - 1; i >= 0; i--) {
+  reverseString += str[i];
+}
+```
+#### 再帰関数を用いる方法
+````
+(str === '') ? '' : reverseString(str.substr(1)) + str.charAt(0);
+````
+
 # 配列
 ## 配列の作成
 ```
@@ -119,6 +138,12 @@ JavaScriptのソートは破壊的
   if ( x[1] < y[1] ) return -1;
   return 0;
 });
+```
+
+### ２次元配列内に値が含まれるかを判定する
+
+```
+array.some(e => e.includes("test"));
 ```
 
 ## 配列の出力
