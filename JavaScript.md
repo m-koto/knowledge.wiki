@@ -118,6 +118,11 @@ array.findIndex(x => x === k ); //kに一致する要素の添字を返す
 ```
 array.reduce((arr, value, i) => (value === k && arr.push(i), arr), []); //kに一致する要素の添字を配列で返す
 ```
+## 2次元配列の特定列の合計を計算する
+### 各配列の0番目の要素を合計
+```
+[[ 1, 7 ],  [ 5, 22 ]].reduce((previousValue, currentValue) => previousValue + currentValue[0], 0);
+```
 
 ## ソート
 JavaScriptのソートは破壊的
