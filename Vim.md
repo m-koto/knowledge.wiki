@@ -34,6 +34,7 @@ set hlsearch
 nmap <Esc><Esc> :nohlsearch<CR><Esc>
 
 inoremap jj <Esc>
+"inoremap <silent> jj <ESC>:<C-u>w<CR>
 nnoremap n nzz
 nnoremap N Nzz
 nnoremap * *zz
