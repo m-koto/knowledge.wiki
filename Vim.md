@@ -2,6 +2,8 @@
 set encoding=utf-8
 scriptencoding utf-8
 
+"set autoread
+
 
 set title
 set number
