@@ -1,20 +1,20 @@
 ```
+set encoding=utf-8
+scriptencoding utf-8
+
+
 set title
 set number
 set ruler
 set wildmenu
+set ambiwidth=double
 
 set clipboard+=unnamed
-
-set ignorecase
-
 set whichwrap=b,s,h,l,<,>,[,]
+set backspace=indent,eol,start
 
 set nobackup
 "set noswapfile
-
-set backspace=indent,eol,start
-set ambiwidth=double
 
 set expandtab
 set tabstop=2
@@ -23,7 +23,12 @@ set autoindent
 
 colorscheme evening
 
+set ignorecase
+set hlsearch
+
 " remap
+nmap <Esc><Esc> :nohlsearch<CR><Esc>
+
 inoremap jj <Esc>
 nnoremap n nzz
 nnoremap N Nzz
