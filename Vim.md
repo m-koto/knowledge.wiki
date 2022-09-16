@@ -11,8 +11,10 @@ set ruler
 set wildmenu
 set ambiwidth=double
 
+set scrolloff=8
+
 set clipboard+=unnamed
-set whichwrap=b,s,h,l,<,>,[,]
+set whichwrap=b,s,h,l,<,>,[,] "~を含めたほうがいい?
 set backspace=indent,eol,start
 
 set nobackup
