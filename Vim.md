@@ -29,8 +29,15 @@ colorscheme evening
 
 set ignorecase
 set hlsearch
+set incsearch
 
 " remap
+" nmap...normalMode
+" imap...insertMode
+" xmap...visualMode
+" nnoremap...再マップを抑制
+
+
 nmap <Esc><Esc> :nohlsearch<CR><Esc>
 
 inoremap jj <Esc>
