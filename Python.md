@@ -161,3 +161,5 @@ print(" ".join(x))
 ```
 1 2 3 4 5
 ```
+# メモ
+https://takeg.hatenadiary.jp/entry/2019/11/29/220817
