@@ -203,7 +203,7 @@ let {A, B} = b.filter(x => x %2 ===0)
 array.split(/\s/);
 ```
 ### その他
-https://language-and-engineering.hatenablog.jp/entry/20100111/p1  
-https://ginpen.com/2018/12/23/array-reduce/
-
+* https://language-and-engineering.hatenablog.jp/entry/20100111/p1
+* https://ginpen.com/2018/12/23/array-reduce/
+* https://zenn.dev/wkb/books/node-tutorial/viewer/todo_09
 
