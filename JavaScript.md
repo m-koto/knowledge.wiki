@@ -98,6 +98,19 @@ let b = [4,5,6]
 
 let c = [...a,...b] //スプレッド演算子
 ```
+## 配列から要素を削除する
+```
+//①
+array = array.filter(e => e !== name);
+
+//②
+let index = array.indexOf(name);
+array.splice(index,1);
+
+//③
+let index = array.findIndex(e => e === name);
+array.splice(index,1);
+```
 
 ## 連想配列の作成とプロパティ名・プロパティ値の代入
 ※連想配列は言語や内部実装によって辞書型、マップ、ハッシュなどとも呼ばれるが、いずれもデータ構造は同じ物を指す  
