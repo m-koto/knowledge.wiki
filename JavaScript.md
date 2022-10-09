@@ -193,6 +193,10 @@ for (const [index, value] of ['a', 'b'].entries()) {
 ```
 
 ## メモ
+### オブジェクトの長さ
+```
+Object.keys(object).length
+```
 ### NaN === NaN
 ```
 if(paserInt(num) === NaN) {}
