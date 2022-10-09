@@ -2,7 +2,7 @@
 set encoding=utf-8
 scriptencoding utf-8
 
-"set autoread
+set autoread
 
 
 set title
@@ -40,8 +40,8 @@ set incsearch
 
 nmap <Esc><Esc> :nohlsearch<CR><Esc>
 
-inoremap jj <Esc>
-"inoremap <silent> jj <ESC>:<C-u>w<CR>
+"inoremap jj <Esc>
+inoremap <silent> jj <ESC>:<C-u>w<CR>
 nnoremap n nzz
 nnoremap N Nzz
 nnoremap * *zz
