@@ -224,3 +224,4 @@ array.split(/\s/);
 * https://ginpen.com/2018/12/23/array-reduce/
 * https://zenn.dev/wkb/books/node-tutorial/viewer/todo_09
 * http://deztec.jp/x/05/faireal/25-index.html
+* https://zenn.dev/ymmt1089/articles/20220603_big_number
