@@ -79,6 +79,16 @@ let arrayReverse = [...Array(N)].map((_, i) => i + 1).reverse(); //要素Nの配
 
 let array2d = [...Array(N)].map(x => x = [...Array(N)].map(x => x = 0)); //要素Nの2次元配列で値0埋め
 ```
+## 配列の先頭・末尾を取得する
+### 先頭 
+```
+array[0]
+```
+### 末尾
+```
+array[array.length - 1]
+array.slice(-1)[0] //sliceは配列で返されるため、[0]でスカラー値に変換する、ただし配列が空の場合undefined
+```
 
 ## 配列の結合
 ```
@@ -123,16 +133,6 @@ for (let key of Object.keys(obj)) {
 }
 ```
 
-## 先頭・末尾を取得する
-### 先頭 
-```
-array[0]
-```
-### 末尾
-```
-array[array.length - 1]
-array.slice(-1)[0] //sliceは配列で返されるため、[0]でスカラー値に変換する、ただし配列が空の場合undefined
-```
 ## 検索・フィルター
 ### 
 ``` 文字列Sから特定の文字の数を数える
