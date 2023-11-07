@@ -36,8 +36,22 @@ for (let i = 1; i <= n; i++) {
   array.push(lines[i].split(' ').map(Number));
 }
 ```
+## 改行を伴わない出力
+※数字を出力する場合にはString()で文字列化する
+```
+process.stdout.write(String(count));
+```
 
 ## 文字列
+
+### 文字を順に処理する
+※aからzを文字コードにすることでfor文で処理する
+```
+for (let i = 'a'.charCodeAt(0); i <= 'z'.charCodeAt(0); i++) {
+  const targetStr = String.fromCharCode(i);
+  …
+}
+```
 ### 文字列の逆順(反転)
 JavaScriptには文字列に対する組み込みのreverse関数は存在しないため、下記のいずれかの方法を取る
 #### メソッドチェーンを用いる方法
@@ -87,15 +101,26 @@ let index = array.findIndex(e => e === name);
 array.splice(index,1);
 ```
 
-## 連想配列の作成とプロパティ名・プロパティ値の代入
+## オブジェクト(連想配列)
 ※連想配列は言語や内部実装によって辞書型、マップ、ハッシュなどとも呼ばれるが、いずれもデータ構造は同じ物を指す  
-存在しないプロパティ名であるとき、プロパティの追加となる  
-プロパティへのアクセスにはドット演算子とプラケット演算子がある  
-数値やハイフンを含む文字列を識別子に使う場合や変数の値をプロパティ名にしたい場合、ドット演算子は使えない  
+### オブジェクト作成オブジェクトの要素(キー/値)の追加 ※プロパティ名・プロパティ値の代入とも
+※要素へのアクセスにはドット演算子とプラケット演算子がある  
+※存在しないプロパティ名であるとき、プロパティの追加となる  
+※数値やハイフンを含む文字列を識別子に使う場合や変数の値をプロパティ名にしたい場合、ドット演算子は使えない  
 ```
-let array = {};
-array.key = value //ドット演算子
-array[key] = value； //ブラケット演算子
+let obj = {};
+obj.key = value //ドット演算子
+obj[key] = value； //ブラケット演算子
+```
+### オブジェクトの長さ
+```
+Object.keys(obj).length
+```
+### オブジェクトの値の取得/出力
+```
+for (let key of Object.keys(obj)) {
+  console.log(obj[key]);
+}
 ```
 
 ## 先頭・末尾を取得する
@@ -109,6 +134,11 @@ array[array.length - 1]
 array.slice(-1)[0] //sliceは配列で返されるため、[0]でスカラー値に変換する、ただし配列が空の場合undefined
 ```
 ## 検索・フィルター
+### 
+``` 文字列Sから特定の文字の数を数える
+const count = [...S].filter(x => x === targetStr).length;
+```
+
 ### 一致する最初の要素を返す
 ```
 array.findIndex(x => x === k ); //kに一致する要素の添字を返す
@@ -168,10 +198,6 @@ for (const [index, value] of ['a', 'b'].entries()) {
 ```
 
 ## メモ
-### オブジェクトの長さ
-```
-Object.keys(object).length
-```
 ### NaN === NaN
 ```
 if(paserInt(num) === NaN) {}
