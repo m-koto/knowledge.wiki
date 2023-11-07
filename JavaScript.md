@@ -126,6 +126,11 @@ obj[key] = value； //ブラケット演算子
 ```
 Object.keys(obj).length
 ```
+### オブジェクトのキーの出力
+```
+const key = Object.keys(obj);
+console.log(key);
+```
 ### オブジェクトの値の取得/出力
 ```
 for (let key of Object.keys(obj)) {
