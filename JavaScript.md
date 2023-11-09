@@ -137,6 +137,31 @@ for (let key of Object.keys(obj)) {
   console.log(obj[key]);
 }
 ```
+### オブジェクトのよろしくない例
+オブジェクトのプロパティは生成した順序で格納され、順番の概念がないため
+順序に意味がある場合にはデータ構造を変えるべき必要がある
+下記の場合、「1行目：bbb,2行目aaa」ようなコードでは「{ bbb: 0, aaa: 0 }」のような形になる
+
+```
+let s = {};
+for (let i = 1; i <= N; i++) {
+  const str = lines[i];
+  s[str] = 0;
+}
+```
+## 配列-オブジェクトの格納例(重複しない要素を格納、重複する場合はvalueを加算)
+```
+let S = [];
+for (let i = 1; i <= N; i++) {
+  const str = lines[i];
+  const index = S.findIndex(e => e.key === str);
+  if (index === -1) {
+      S.push({key:str, value:1});
+  } else {
+      S[index].value = S[index].value + 1;
+  }
+}
+```
 
 ## 検索・フィルター
 ### 
@@ -170,6 +195,9 @@ JavaScriptのソートは破壊的
 同じ序列を持つ値の順番が保証されない(return 0する)  
 逆順にするときは .reverse() する  
 ### 連想配列のソート
+文字
+[{key:aac},{key:aab}].sort((a, b) =>  a.key < b.key ? -1 : 1);
+数字
 ```
 [{score:55},{score:33},{score:44}].sort((x , y) => (x.score - y.score));
 ```
