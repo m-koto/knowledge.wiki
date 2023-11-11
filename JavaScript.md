@@ -208,7 +208,9 @@ JavaScriptのソートは破壊的
 逆順にするときは .reverse() する  
 ### 連想配列のソート
 文字
+```
 [{key:aac},{key:aab}].sort((a, b) =>  a.key < b.key ? -1 : 1);
+```
 数字
 ```
 [{score:55},{score:33},{score:44}].sort((x , y) => (x.score - y.score));
