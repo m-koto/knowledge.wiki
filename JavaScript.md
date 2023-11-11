@@ -137,6 +137,18 @@ for (let key of Object.keys(obj)) {
   console.log(obj[key]);
 }
 ```
+## Setオブジェクト
+## Setで重複を排除する
+```
+let setObj = new Set([1, 2, 2, 3, 4, 5])
+console.log(setObj) // Set { 1, 2, 3, 4, 5 }
+```
+### Setオブジェクトを配列に変換する
+```
+Array.from(setObj)
+console.log(setObj)
+```
+
 ## データ構造
 ### オブジェクト
 下記の場合、「1行目：bbb,2行目aaa」ようなコードでは「{ bbb: 0, aaa: 0 }」になる
