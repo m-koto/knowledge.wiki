@@ -30,7 +30,7 @@ let array = lines[0].split(" ").map(Number);
 7 8
 ```
 ```
-const [n]= parseInt(lines[0]);
+const n = parseInt(lines[0]);
 let array = []
 for (let i = 1; i <= n; i++) {
   array.push(lines[i].split(' ').map(Number));
