@@ -245,6 +245,13 @@ for (const [index, value] of ['a', 'b'].entries()) {
 ```
 
 ## メモ
+### 三項演算子とreturn
+return の位置は三項演算子の前(忘れがちなのでメモ)
+```
+const gcd = (x, y) => {
+    return x % y ? gcd(y, x % y) : y;
+};
+```
 ### NaN === NaN
 ```
 if(paserInt(num) === NaN) {}
